@@ -116,7 +116,12 @@ plt.show()
 ```
 
 ## Output:
-![SVM For Spam Mail Detection](sam.png)
+<img width="687" height="420" alt="image" src="https://github.com/user-attachments/assets/51099187-a2cf-4279-8cdf-0690926cde51" />
+<img width="387" height="317" alt="image" src="https://github.com/user-attachments/assets/7f65f24f-32d8-4854-ad52-1bc2775d0bb4" />
+<img width="450" height="310" alt="image" src="https://github.com/user-attachments/assets/d2be4171-e92f-4bd0-8aaf-848b6894c778" />
+<img width="495" height="176" alt="image" src="https://github.com/user-attachments/assets/08113c9c-6ceb-428e-9ac4-37e19c8fde02" />
+<img width="361" height="312" alt="image" src="https://github.com/user-attachments/assets/45c225aa-d332-43c7-aecc-86c6fb2bbff1" />
+
 
 
 ## Result:
